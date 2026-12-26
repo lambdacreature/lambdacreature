@@ -6,6 +6,10 @@ I'm a computer science student passionate about Linux, Retro Platforms, Networki
 **Second-year CS Student** at the **Universidad de las Ciencias Informáticas (UCI), Cuba**.
 
 ---
+<p align="center">
+  <img src="https://api.boot.dev/v1/users/public/de9a9f0a-7a88-42e0-bf65-2240bbb7b2d4/thumbnail" alt="Boot.dev profile card" />
+</p>
+---
 
 #### **Languages**
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
