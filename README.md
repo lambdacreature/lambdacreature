@@ -1,4 +1,4 @@
-## Hey there, I'm Sidhe
+## Hey there, I'm Jonathan
 
 I'm a computer science student passionate about Linux, Retro Platforms, Networking, Algorithms, Math, Science and Software Development.
 
@@ -9,6 +9,7 @@ I'm a computer science student passionate about Linux, Retro Platforms, Networki
 <p align="center">
   <img src="https://api.boot.dev/v1/users/public/de9a9f0a-7a88-42e0-bf65-2240bbb7b2d4/thumbnail" alt="Boot.dev profile card" />
 </p>
+
 ---
 
 #### **Languages**
